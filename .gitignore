@@ -1,0 +1,27 @@
+# 가상환경
+.venv/
+venv/
+env/
+
+# 환경변수
+.env
+
+# Python 캐시
+__pycache__/
+*.py[cod]
+*.pyo
+
+# pytest
+.pytest_cache/
+
+# 빌드
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# 로그
+*.log
